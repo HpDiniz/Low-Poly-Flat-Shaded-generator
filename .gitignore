@@ -1,0 +1,64 @@
+﻿# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# BLENDER
+# ==========================================
+*.blend1
+*.blend2
+*.blend@
+*.bphys
+*.blend1.gz
+*.log
+
+# ==========================================
+# GODOT GENERATED FILES
+# ==========================================
+godot/.godot/
+godot/export.cfg
+godot/export_presets.cfg
+
+# ==========================================
+# TEMPORARY AND BACKUP FILES
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# ==========================================
+# GENERATED INTERMEDIATE FILES
+# ==========================================
+assets/generated/temp/
+assets/generated/cache/
+reports/temp/
+
+# ==========================================
+# EDITOR
+# ==========================================
+.vscode/
+.idea/
