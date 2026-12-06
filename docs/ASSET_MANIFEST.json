@@ -1,0 +1,22 @@
+﻿{
+    "project":  "Quiosque Copacabana",
+    "version":  "1.0.0",
+    "art_style":  "Low-Poly Flat-Shaded",
+    "units":  "meters",
+    "grid":  {
+                 "rotation_increment_degrees":  90,
+                 "vertical_axis":  "Y",
+                 "cell_size":  [
+                                   1,
+                                   1
+                               ],
+                 "horizontal_axes":  [
+                                         "X",
+                                         "Z"
+                                     ],
+                 "seamless_modular_joining":  true
+             },
+    "assets":  [
+
+               ]
+}
